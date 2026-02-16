@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>To-Do List Basico - Meu Projeto</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <h1>To-Do List Basico</h1>
+    <p>Gerencie suas tarefas com prioridades, filtros e edição!</p>
+    
+    <div class="add-task">
+      <input type="text" id="task-input" placeholder="Digite uma nova tarefa..." maxlength="100">
+      <select id="priority-select">
+        <option value="baixa">Baixa</option>
+        <option value="media">Média</option>
+        <option value="alta">Alta</option>
+      </select>
+      <button id="add-btn">Adicionar</button>
+    </div>
+    
+    <div class="filters">
+      <button class="filter-btn active" data-filter="all">Todas</button>
+      <button class="filter-btn" data-filter="pending">Pendentes</button>
+      <button class="filter-btn" data-filter="completed">Concluídas</button>
+    </div>
+    
+    <div class="progress-bar">
+      <div id="progress-fill"></div>
+      <span id="progress-text">0% Concluído</span>
+    </div>
+    
+    <ul id="task-list"></ul>
+    
+    <div class="stats">
+      <p id="task-count">Tarefas pendentes: 0 | Total: 0</p>
+    </div>
+  </div>
+  
+  <div id="delete-modal" class="modal">
+    <div class="modal-content">
+      <p>Tem certeza que deseja deletar esta tarefa?</p>
+      <button id="confirm-delete">Sim</button>
+      <button id="cancel-delete">Não</button>
+    </div>
+  </div>
+  
+  <script src="script.js"></script>
+</body>
+</html>
